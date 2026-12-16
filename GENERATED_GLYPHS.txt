@@ -1,3 +1,11 @@
+Latest rough-frame adjustment - 2026-12-16
+All 1693 rough SVGs have at least one stroke visibly outside the inner 300px frame.
+875 existing stroke finishes were extended in place; 199 intact glyphs/marks
+were repositioned to cross the nearest frame boundary. 619 were already
+compliant. All 1693 regular SVGs and all stroke-path counts remain unchanged.
+Source/handwriting notices are retained. These rule adjustments are synthetic.
+See provenance/rough_frame_1216.json for individual modifications.
+
 Latest handwriting rebuild — 2026-12-16
 Audited 1372 regular and 639 rough handwritten SVGs,
 recovered from manual-upload commits with synthetic metadata excluded.

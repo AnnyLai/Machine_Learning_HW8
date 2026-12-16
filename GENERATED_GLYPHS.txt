@@ -1,3 +1,17 @@
+Latest handwriting rebuild — 2026-12-16
+Audited 1372 regular and 639 rough handwritten SVGs,
+recovered from manual-upload commits with synthetic metadata excluded.
+The 1375 unwritten SVGs are regenerated from the audited originals.
+The writer Thousand Character Classic (千字文) is the primary style source;
+other handwriting only supplements missing stroke shapes. Calibration and
+per-style donor selection counts are recorded in the provenance manifest.
+Matching same-style handwritten characters are reused; available handwritten
+counterpart geometry is used before measured target-style stroke transfer.
+All actual handwritten blobs are preserved byte-for-byte. Generated
+completions remain synthetic approximations, not manual pen input.
+See provenance/handwriting_rebuild_1216_qianzi.json for source paths and hashes.
+Each SVG update has its own regular/rough commit subject. Earlier notices follow.
+
 Latest handwriting rebuild — 2026-12-14
 Audited 479 genuine handwritten SVGs per style, recovered from manual-upload
 commits. Actual handwriting is restored byte-for-byte where earlier synthetic

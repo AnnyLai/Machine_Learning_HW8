@@ -1,3 +1,12 @@
+Latest revision - 2026-12-16
+Other manuscript: regenerate 181 regular and 181 rough SVGs using the writer's
+Thousand Character Classic. Ordered rough terminals get 8px follow-through;
+newly regenerated glyphs reach the frame first where needed. Stationary marks
+retain their existing overflow. Original stroke bodies outside Other are retained.
+All 1693 rough glyphs cross the inner frame; all paired stroke counts agree.
+Synthetic assistance, not manual pen input. Full source/license notices retained.
+See provenance/direction_other_1216.json.
+
 Latest rough-frame adjustment - 2026-12-16
 All 1693 rough SVGs have at least one stroke visibly outside the inner 300px frame.
 875 existing stroke finishes were extended in place; 199 intact glyphs/marks
